@@ -78,6 +78,4 @@ Makes a few dozen seconds of live requests under the throttle. Failure means `cu
 
 ## License
 
-**All rights reserved** (see [LICENSE](LICENSE)). The source is public for viewing and
-for contributions back to this repository via pull request. It is not open source — you
-may not redistribute it or publish your own version. See the LICENSE file for details.
+Source-available, not open source. You may install and run it; you may not redistribute or modify it. See [LICENSE](LICENSE).
